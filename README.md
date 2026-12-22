@@ -407,6 +407,10 @@ The Groq base URL, CORS origins (`localhost:3000` and `127.0.0.1:3000`), upload 
 
 ## Usage
 
+## Application Preview
+
+![AURA Dashboard](screenshots/aura-dashboard.png)
+
 ### Web interface
 
 | UI label | API mode | Intended use |
