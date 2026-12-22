@@ -1,0 +1,41 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.bak
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+
+# User data and runtime storage
+rag/user_uploads/
+rag/user_documents_db/
+data_analyst_agent/workspace/
+data_analyst_agent/data.csv
+sales.csv
+
+# Local datasets and private files
+*.sqlite
+*.db
+
+# PDF source documents (review before publishing)
+rag/*.pdf
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/next-env.d.ts
+frontend/tsconfig.tsbuildinfo
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
